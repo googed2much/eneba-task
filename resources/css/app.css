@@ -8,4 +8,37 @@
         'Instrument Sans', ui-sans-serif, system-ui, sans-serif,
         'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol',
         'Noto Color Emoji';
+
+    /* A light shade of purple across the store. */
+    --color-ink: #231b40;
+    --color-cream: #f3f1ff;
+
+    /* `violet` remapped to a soft purple scale. */
+    --color-violet: #a78bfa;
+    --color-violet-50: #f5f3ff;
+    --color-violet-100: #ede9fe;
+    --color-violet-200: #ddd6fe;
+    --color-violet-300: #c4b5fd;
+    --color-violet-400: #a78bfa;
+    --color-violet-500: #8b5cf6;
+    --color-violet-600: #7c3aed;
+    --color-violet-700: #6d28d9;
+    --color-violet-800: #5b21b6;
+    --color-violet-900: #4c1d95;
+    --color-violet-950: #2e1065;
+}
+
+@layer base {
+    /* Never show a coloured backdrop/veil over the page (e.g. native popovers). */
+    ::backdrop,
+    #nprogress::backdrop {
+        display: none;
+        background: transparent;
+    }
+
+    body {
+        background-color: var(--color-cream);
+        color: var(--color-ink);
+        overflow-x: clip;
+    }
 }
