@@ -1,7 +1,7 @@
 import { createInertiaApp } from '@inertiajs/react';
 import { RootLayout } from './components/root-layout';
 
-const appName = import.meta.env.VITE_APP_NAME || 'Laravel';
+const appName = import.meta.env.VITE_APP_NAME || 'GameVault';
 
 void createInertiaApp({
     title: (title) => (title ? `${title} - ${appName}` : appName),
